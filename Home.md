@@ -1,1 +1,1 @@
-Welcome to the ManagementMsOfficeDeploymentToolShare wiki!
+右側ツリーより選択してください
